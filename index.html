@@ -11,37 +11,29 @@
     <div class="container">
       <div class="logo">Portfolio</div>
       <nav id="navbar">
-        <ul class="sidebar">
-          <li onclick=hideSidebar()><a href="#"><svg class="close-icon" xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
-          <li><a href="#hero">Hero</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
         <ul>
           <li><a href="#hero">Hero</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li onclick=showSidebar()><a href="#"><svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+          
         </ul>
        
       </nav>
-       <img src="assets/moon-solid-24.png" id="icon">
+
     </div>
   </header>
 
   <main>
-    <!-- hero Section -->
+   
     <section class="hero">
       <div class="container">
         <h1>Hello. I’m <span class="highlight">Chaimae Lahrach</span></h1>
-        <h2>I'm a Bachelor’s student in Computer Engineering</h2>
-        <p>Computer Engineering student taking my first steps as a full-stack developer</p>
+        <h2>I'm a Master's student in Software Engineering & Cybersecurity</h2>
+        <p>Building on my Computer Engineering foundation to specialize in secure, full-stack systems</p>
         <div class="buttons">
-          <a href="#about" class="btn btn-primary">learn more</a>
+          <a href="#about" class="btn btn-primary">About Me</a>
           <a href="#contact" class="btn btn-secondary">Get in Touch</a>
         </div>
       </div>
@@ -50,29 +42,42 @@
 <section class="about" id="about">
   <div class="container">
     <h2>About Me</h2>
-    <p class="subtitle">Computer Engineering student passionate about building functional, clean, and meaningful digital experiences</p>
+    <p class="subtitle">Software Engineering & Cybersecurity Master's student passionate about building secure, functional, and meaningful digital experiences</p>
 
     <div class="cards-container">
       <!-- Card 1: Development -->
       <div class="card">
         <div class="icon-circle">💻</div>
         <h3>Development</h3>
-        <p>I build responsive, user-friendly websites using modern front-end technologies like HTML, CSS, and JavaScript. I enjoy turning design mockups into working code and am currently deepening my knowledge in full-stack development.</p>
-      </div>
+        <P>I build modern fullstack web applications using Angular,
+           Spring Boot, and MySQL. Through my PFE internship at Marsa Maroc,
+            I developed GPI, a complete IT asset management system,
+             from database design to automated document generation.</P>   
+   </div>
 
       <!-- Card 2: Problem Solving -->
       <div class="card">
         <div class="icon-circle">🧠</div>
         <h3>Problem Solving</h3>
-        <p>I love breaking down complex challenges into logical steps.I approach every problem with curiosity and precision.</p>
+      <P>I love breaking down complex challenges into logical steps.
+         Building GPI meant designing a system to handle equipment assignments,
+          maintenance tracking, and reforms, real-world logic, not just theory.</P>
       </div>
 
       <!-- Card 3: Continuous Learning -->
       <div class="card">
         <div class="icon-circle">📚</div>
         <h3>Continuous Learning</h3>
-        <p>As a lifelong learner, I actively explore new tools and concepts. I believe growth happens outside the comfort zone, and I’m excited to learn from real-world projects.</p>
+        <p>As a lifelong learner, I'm now pursuing a Master's in Software Engineering & Cybersecurity,
+           building on my Licence in Computer Engineering to specialize in secure, 
+           scalable systems.</p>
       </div>
+      <div class="card">
+      <div class="icon-circle">🔒</div>
+      <h3>Cybersecurity</h3>
+      <p>I'm passionate about building resilient systems, 
+        not just applications that work, but ones designed to withstand real threats.
+         My Master's is helping me think like both a developer and a defender.</p>
     </div>
   </div>
 </section>
@@ -83,31 +88,70 @@
     <p class="subtitle">A selection of my recent work that showcases my skills and passion</p>
 
     <div class="projects-grid">
-      <!-- Project 1: Portfolio -->
-      <div class="project-card">
-        <img src="assets/PORTFOLIO 2024.jpg" alt="Portfolio Screenshot" class="project-image">
-        <h3>Portfolio</h3>
-        <p>Conception et développement d’un site web présentant mes projets personnels et académiques, avec une interface claire et responsive.</p>
+      <!-- Project 1:GPI-->
+      <div class="project-card"
+        data-title="Gestion de Parc Informatique (GPI)"
+        data-image="assets/Screenshot 2026-05-17 224001.png"
+        data-github="https://github.com/chaimaelahrach0311-dev/parc-project"
+        data-tech="Spring Boot, Angular, MySQL, Git"
+        data-description="A fullstack web application built during my PFE internship at Marsa Maroc,
+         dedicated to managing the complete lifecycle of IT equipment (PCs, screens, printers).
+
+        The app handles equipment assignments, maintenance, stock levels, and reforms (end-of-life equipment),
+         with automated generation of administrative documents in PDF and Excel formats.
+
+        My role: designed the database schema, built the Angular frontend, and developed the Spring Boot REST API that powers the whole system.
+         The biggest challenge was modeling the equipment lifecycle so that assignments, maintenance history,
+          and reforms stayed consistent across the app, then automating document generation so staff no longer had to create reports by hand.">
+        <img src="assets/Screenshot 2026-05-17 224001.png" alt="GPI Screenshot" class="project-image">
+        <h3>Gestion de Parc Informatique (GPI)</h3>
+        <p>Fullstack web application for complete IT asset lifecycle management 
+          (PCs, screens, printers). Handles equipment assignments, maintenance tracking,
+           stock, and reforms, with automated PDF/Excel document generation.
+          </p>
         <div class="tech-stack">
-          <span>Tech:</span> Figma, HTML5, CSS3, JavaScript
+          <span>Tech:</span>Spring Boot, Angular, MySQL, Git
         </div>
       </div>
 
       <!-- Project 2: Pierre-Papier-Ciseau -->
-      <div class="project-card">
+      <div class="project-card"
+      data-title="Pierre-Papier-Ciseau"
+        data-image="assets/yan ken po_.jpg"
+        data-github="https://github.com/chaimaelahrach0311-dev/PierrePapierCiseaux"
+        data-tech="Java (POO)"
+        data-description="An interactive Rock-Paper-Scissors game built in Java,
+         following object-oriented programming principles.
+
+        The game implements the core business logic,
+         rule handling, and score tracking, with a clean class structure separating game logic from user interaction.
+
+        This project was a good exercise in applying OOP fundamentals (encapsulation, class design) to a small but complete interactive application.">
       <img src="assets/yan ken po_.jpg" alt="Rock Paper Scissors Game" class="project-image">
         <h3>Pierre-Papier-Ciseau</h3>
-        <p>Développement d’un jeu interactif implémentant la logique métier, la gestion des règles et le suivi des scores, en respectant les principes de la programmation orientée objet.</p>
+        <p>Développement d’un jeu interactif implémentant la logique métier,
+           la gestion des règles et le suivi des scores,
+            en respectant les principes de la programmation orientée objet.</p>
         <div class="tech-stack">
           <span>Tech:</span> Java (POO)
         </div>
       </div>
 
       <!-- Project 3: Moto680 -->
-      <div class="project-card">
+      <div class="project-card"
+      data-title="Moto6809"
+        data-image="assets/download.jpg"
+        data-github="https://github.com/chaimaelahrach0311-dev/moto6809"
+        data-tech="Java"
+        data-description="A software emulator of the Motorola 6809 processor, built in Java.
+
+        The emulator handles register management, memory addressing, and the execution of opcodes, effectively simulating how the physical processor interprets and runs machine instructions.
+
+        This project pushed me to understand computer architecture at a low level: how a CPU fetches, decodes, and executes instructions, and how to translate that logic into clean, well-structured Java code.">
        <img src="assets/download.jpg" alt="Moto680 Emulator" class="project-image">
         <h3>Moto6809</h3>
-        <p>Réalisation d’un émulateur du processeur Motorola 6809 en Java, incluant la gestion des registres, de la mémoire et de l’exécution des opcodes.</p>
+        <p>Réalisation d’un émulateur du processeur Motorola 6809 en Java,
+           incluant la gestion des registres, de la mémoire et de l’exécution des opcodes.</p>
         <div class="tech-stack">
           <span>Tech:</span> Java
         </div>
@@ -115,6 +159,19 @@
     </div>
   </div>
 </section>
+<!-- Project Modal -->
+<div class="modal-overlay" id="projectModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <img src="" alt="" class="modal-image" id="modalImage">
+    <div class="modal-body">
+      <h3 id="modalTitle"></h3>
+      <div class="tech-stack" id="modalTech"></div>
+      <p id="modalDescription" class="modal-description"></p>
+      <a href="#" target="_blank" rel="noopener" class="btn btn-primary" id="modalGithub">View Code on GitHub</a>
+    </div>
+  </div>
+</div>
 <!-- Skills Section -->
 <section class="skills" id="skills">
   <div class="container">
@@ -130,6 +187,7 @@
           <li>HTML5</li>
           <li>CSS3</li>
           <li>JavaScript</li>
+          <li>Angular</li>
         </ul>
       </div>
 
@@ -140,9 +198,10 @@
         <ul class="skill-list">
           <li>Java (OOP, Collections)</li>
           <li>C</li>
-          <li>Python</li>
           <li>SQL / MySQL</li>
           <li>Merise (Database Modeling)</li>
+          <li>PHP</li>
+          <li>SpringBoot</li>
         </ul>
       </div>
 
@@ -153,6 +212,10 @@
         <ul class="skill-list">
           <li>Git / GitHub</li>
           <li>VS Code</li>
+          <li>Postman</li>
+          <li>Figma</li>
+          <li>Linux</li>
+      
         </ul>
       </div>
     </div>
@@ -162,7 +225,7 @@
 <section class="contact" id="contact">
   <div class="container">
     <h2>Get In Touch</h2>
-    <p class="subtitle">I’m currently seeking a PFE internship starting March 2026. Let’s connect!</p>
+    <p class="subtitle">I’m currently seeking a internship starting july 2026. Let’s connect!</p>
 
     <div class="contact-content">
       <!-- Left: Contact Info (Vertical) -->
@@ -193,12 +256,13 @@
       </div>
 
       <!-- Right: Form -->
-     <form  action="https://api.web3forms.com/submit" method="POST" class="contact-right">
+     <form  id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-right">
       <input type="hidden" name="access_key" value="e834da68-0190-42dc-983d-a606349e065c">
           <input type="text" name="name" placeholder="Your Name" class="contact-inputs" required />
           <input type="email" name="email" placeholder="Your Email" class="contact-inputs" required />
           <textarea name="message" placeholder="Your Message"class="contact-inputs" required></textarea>
-          <button type="submit" class="btn btn-primary">Send Message</button>
+          <button type="submit" class="btn btn-primary" id="contactSubmitBtn">Send Message</button>
+          <p id="contactFormStatus" class="form-status"></p>
      </form>
 
     </div>
